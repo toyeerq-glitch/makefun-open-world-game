@@ -1,39 +1,38 @@
-# Lantern Vale
+# Lantern Vale · 灯谷行
 
 [![Make the best open world game](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/c/best-open-world-game-20261224-0000) [![Rank](https://make.fun/badge/best-open-world-game-20261224-0000/toyeerq-glitch/makefun-open-world-game/rank.svg)](https://make.fun/c/best-open-world-game-20261224-0000) [![Reward](https://make.fun/badge/best-open-world-game-20261224-0000/toyeerq-glitch/makefun-open-world-game/reward.svg)](https://make.fun/c/best-open-world-game-20261224-0000)
 
-![A traveler holding a lantern at Willow Crossing, with a route across the red bridge to Bell Shrine](../screenshots/01-willow-crossing.jpg)
+![Willow Crossing with a traveler, a stag and a route to Bell Shrine](../screenshots/01-willow-crossing.jpg)
 
-Five lanterns have gone dark across the valley. Pick a route through the orchards, ride a stag across the wheat fields, or launch a skiff from the riverbank. When every light is burning, return to Willow Inn for the festival.
+Five lanterns have gone out in the valley. Pick the first one on the map, call a stag or take a skiff downriver. Each lantern has a carving and three linked dials. Set the arrows to match the carving, then light the wick. When all five lanterns are lit, return to Willow Inn for the festival.
 
-## Play offline
+Download the repository, keep the `game` directory together and open [game/index.html](../game/index.html) in a browser. The game runs offline. Switch between English and Chinese in the top bar. Progress stays on this device when local storage is available.
 
-Open [game/index.html](../game/index.html) in desktop Chrome with the rest of the `game` folder beside it. There is no installation step. Click **中** for Chinese or **EN** for English.
+## On the road
 
 | Action | Controls |
 | --- | --- |
-| Walk or steer | WASD, arrow keys, or drag |
-| Follow a route | Click the ground, a landmark or a destination on the map |
-| Take over movement | Press a direction key, right-click or press Esc |
-| Run | Hold Shift |
-| Talk, light a lantern or enter the inn | E or Space |
-| Ride or dismount | R |
-| Launch a skiff or land near the shore | B |
-| Open the map or journal | M or Q |
-| Change time of day | T |
-| Zoom | Mouse wheel, + or −. Press 0 to reset |
-| Pause, reduce motion or restart | ? or Esc |
+| Walk or run | WASD or arrow keys, hold Shift to run |
+| Travel to a destination | Click the ground, a landmark or the map |
+| Follow the suggested route or interact | E or the action button |
+| Stop following a route | Move manually or right-click |
+| Call the stag or dismount | R |
+| Board the skiff or land near an open bank | B |
+| Open the map or the journal | M or Q |
+| Look around or zoom | Drag or scroll, pinch on touchscreens |
+| Wait six hours | T |
+| Close a panel, center the view or pause | Esc |
 
-The journal lets you choose any lantern first. Blue dots mark docks, and green dots lead to twelve fireflies. Bring the fireflies to Orchard Fair to earn a jade charm. The game saves progress locally when the browser permits it.
+Touch players can use the movement pad and tap the compass to pick a destination. The journal records each place you visit and can lead you to the next firefly. Take twelve to Orchard Fair for a wind chime that makes your stag faster.
 
-![Riding through the wheat fields toward Sunwind Mill](../screenshots/02-windmill-trail.jpg)
+![Riding through the wheat fields to Sunwind Mill](../screenshots/02-windmill-trail.jpg)
 
-![A skiff on the water outside Lotus Quay](../screenshots/03-lotus-quay.jpg)
+![Following a water route near Lotus Quay](../screenshots/03-lotus-quay.jpg)
 
-![The path to Pine Temple at dusk](../screenshots/04-pine-temple.jpg)
+![Lanterns among the pines at Pine Temple](../screenshots/04-pine-temple.jpg)
 
-## Package the entry
+## Packaging
 
-Run `node main.ts` with Node 22.18 or newer. The program copies `game/` and `screenshots/` to `/output` and writes `dossier.json` using the competition kit's unmodified `vendor/makefun-game.ts`. For a local build, set `MAKEFUN_OUTPUT_DIR` to a fresh directory.
+Run `node main.ts` on Node 22.23.4. The entry copies `game/` and `screenshots/` and writes the canonical `dossier.json` with the supplied `vendor/makefun-game.ts`. Use an empty `MAKEFUN_OUTPUT_DIR` for a local test. It defaults to `/output` when no output directory is configured. Existing game, screenshot or dossier targets are left intact.
 
-The original project carries the [MIT license](../LICENSE).
+The original pixel art is bundled with its map and sprite coordinates under `game/art/`. The HTML, CSS, gameplay modules and packager were written in a fresh session for this edition.

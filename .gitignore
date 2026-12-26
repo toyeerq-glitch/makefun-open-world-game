@@ -1,0 +1,11 @@
+# Local handoff, QA output and private submission materials
+/GAME_READY.md
+/out/
+/output/
+/wallet.json
+/transcripts*.tar.gz
+*.jsonl
+*.log
+*.key
+.env*
+node_modules/

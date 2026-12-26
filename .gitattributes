@@ -1,0 +1,7 @@
+* text=auto eol=lf
+vendor/makefun-game.ts -text
+LICENSE -text
+README.md -text
+*.webp binary
+*.png binary
+*.jpg binary
